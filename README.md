@@ -34,7 +34,7 @@ The arcade buttons mount in the case lid in the same arrangement, with a wire fr
 <img width="1274" height="708" alt="Screenshot 2026-10-26 163737" src="https://github.com/user-attachments/assets/a682d48d-43c9-4468-9e5c-af3e95b4692a" />
 Layout of components
 
-## Schematic
+##  Schematic
 
 <img width="848" height="596" alt="Screenshot 2026-10-26 164018" src="https://github.com/user-attachments/assets/df8f78d2-8537-4a96-b255-f42a1893bdef" />
 
