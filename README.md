@@ -89,7 +89,8 @@ All buttons and the toggle connect their pin to ground, and the firmware enables
 
 ## Firmware
 
-Firmware is in progress.
+Firmware is complete; may need changes during the build stage.
+'firmware/'
 
 <!-- Add a link to your firmware folder or repo here, and note which language you're using -->
 
