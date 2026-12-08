@@ -31,7 +31,7 @@ The board is 120 x 70 mm and follows the original sketch:
 
 The arcade buttons mount in the case lid in the same arrangement, with a wire from each button to its connector on the board.
 
-<img width="1274" height="708" alt="Screenshot 2026-10-26 163737" src="https://github.com/user-attachments/assets/a682d48d-43c9-4468-9e5c-af3e95b4692a" />
+<img width="1274" height="708" alt="schematic" src="https://github.com/user-attachments/assets/a682d48d-43c9-4468-9e5c-af3e95b4692a" />
 Layout of components
 
 ##  Schematic
